@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Cross-platform Auth",
+    "slug": "cross-platform-auth",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["android", "ios", "web"],
+    "ios": {
+      "bundleIdentifier": "com.hbplus.crossplatformauth"
+    },
+    "android": {
+      "package": "com.hbplus.crossplatformauth"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
