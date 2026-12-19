@@ -1,4 +1,4 @@
-const ALLOWED_EMAIL_DOMAIN = 'gmail.com';
+const ALLOWED_EMAIL_DOMAIN = 'hbplus.fit';
 
 function isAllowedEmailDomain(email) {
   if (typeof email !== 'string') {

@@ -17,7 +17,6 @@ test('normalizes an allowed email and defaults new users to the user role', asyn
 
 test('rejects emails outside the exact @hbplus.fit domain', async () => {
   const rejectedEmails = [
-    'employee@hbplus.fit',
     'employee@evil-hbplus.fit',
     'employee@hbplus.fit.evil'
   ];
